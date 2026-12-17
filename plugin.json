@@ -1,0 +1,18 @@
+{
+  "name": "ai-product-video-maker",
+  "displayName": "AI Product Video Maker - Script and direct e-commerce product demo, unboxing, and conversion videos | Xây dựng kịch bản quay dựng video giới thiệu, đập hộp và demo sản phẩm tăng chuyển đổi",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/ai-product-video-maker",
+  "homepage": "https://github.com/vbc-official/ai-product-video-maker",
+  "description": "Script and direct e-commerce product demo, unboxing, and conversion videos. Xây dựng kịch bản quay dựng video giới thiệu, đập hộp và demo sản phẩm tăng chuyển đổi. Target: E-commerce Brands, Sellers / Chủ shop, Thương hiệu TMĐT.",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "When creating a 15-45s product demo, unboxing, or conversion ad script for TikTok Shop, Shopee, Reels, or Amazon",
+    "When needing shot-by-shot visual direction, macro lighting tips, and shoppable on-screen overlay timings",
+    "When turning a product's feature list into benefit-driven visual proof that overcomes buyer skepticism"
+  ]
+}
