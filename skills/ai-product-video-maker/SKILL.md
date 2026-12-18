@@ -1,15 +1,7 @@
 ---
 name: ai-product-video-maker
-description: "Script and direct e-commerce product demo, unboxing, and conversion videos. Xây dựng kịch bản quay dựng video giới thiệu, đập hộp và demo sản phẩm tăng chuyển đổi."
-metadata:
-  title: "AI Product Video Maker"
-  group: "Global Bilingual"
-  target_users: "E-commerce Brands, Sellers / Chủ shop, Thương hiệu TMĐT"
-  menu_categories:
-    - "Video & Audio"
-    - "E-commerce"
-    - "Marketing"
-  version: "1.0.0"
+description: >-
+  Use when applying AI Product Video Maker: Script and direct e-commerce product demo, unboxing, and conversion videos. Xây dựng kịch bản quay dựng video giới thiệu, đập hộp và demo sản phẩm tăng chuyển đổi.
 ---
 
 # AI Product Video Maker
