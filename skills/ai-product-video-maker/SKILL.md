@@ -1,7 +1,7 @@
 ---
 name: ai-product-video-maker
 description: >-
-  Use when applying AI Product Video Maker: Script and direct e-commerce product demo, unboxing, and conversion videos. Xây dựng kịch bản quay dựng video giới thiệu, đập hộp và demo sản phẩm tăng chuyển đổi.
+  Use when you need to script and direct e-commerce product demo, unboxing, and conversion videos | Kích hoạt khi cần xây dựng kịch bản quay dựng video giới thiệu, đập hộp và demo sản phẩm tăng chuyển đổi.
 ---
 
 # AI Product Video Maker
